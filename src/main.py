@@ -40,3 +40,4 @@ if __name__ == "__main__":
         "sample_input.txt", "sample_output.txt", "Интеграция", "Сборка"
     )
     print("Итоговый пакет ответа:", result)
+
